@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini App — Пример</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Mini App — пример</h1>
+    <p>Заполните форму и нажмите «Отправить боту».</p>
+
+    <label>Имя
+      <input id="name" type="text" placeholder="Введите имя" />
+    </label>
+
+    <label>Сообщение
+      <textarea id="message" placeholder="Текст сообщения"></textarea>
+    </label>
+
+    <div class="buttons">
+      <button id="sendBtn">Отправить боту</button>
+      <button id="closeBtn">Закрыть</button>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
